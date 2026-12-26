@@ -1,0 +1,26 @@
+# Runtime dependencies.
+#
+# On Blackwell (RTX 50xx), install torch with the CUDA 12.8 build FIRST:
+#   pip install torch --index-url https://download.pytorch.org/whl/cu128
+# then:
+#   pip install -r requirements.txt
+
+# --- LLM ---
+ollama>=0.4.0
+
+# --- ASR ---
+faster-whisper>=1.1.0
+sounddevice>=0.5.0
+numpy>=1.26.0
+
+# --- TTS ---
+kokoro>=0.9.4
+soundfile>=0.12.1
+torch>=2.6.0
+
+# --- Hotkeys ---
+pynput>=1.7.7
+
+# --- GUI / Live2D ---
+PySide6>=6.7.0
+live2d-py>=1.1.1

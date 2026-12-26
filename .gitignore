@@ -1,0 +1,17 @@
+# Ignore specific JSON files
+chat_history.json
+settings.json
+
+# Ignore every subfolder from the root
+/*/
+!/Sakuya_bot/
+
+# Ignore Virtual Environments (anywhere)
+venv/
+.venv/
+env/
+.env/
+
+# Ignore Python cache & compiled files (anywhere)
+__pycache__/
+*.py[cod]
